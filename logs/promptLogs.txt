@@ -1,0 +1,18 @@
+PROMPT: Bamboo Toothbrush Eco Friendly Toothbrush
+RESPONSE: {"primary_category":"Personal Care","sub_category":"Oral Care","seo_tags":["eco toothbrush","bamboo toothbrush","plastic free toothbrush"],"sustainability_filters":["plastic-free","biodegradable"]}
+
+PROMPT: impact calculation
+RESPONSE: {"plastic_saved":"1000 grams","carbon_avoided":"2.5 kg","impact_statement":"This order helps reduce plastic waste and supports sustainable products."}
+
+PROMPT: Bamboo Toothbrush Eco Friendly Toothbrush
+RESPONSE: {"primary_category":"Personal Care","sub_category":"Oral Care","seo_tags":["eco toothbrush","bamboo toothbrush","plastic free toothbrush"],"sustainability_filters":["plastic-free","biodegradable"]}
+
+PROMPT: impact calculation
+RESPONSE: {"plastic_saved":"1000 grams","carbon_avoided":"2.5 kg","impact_statement":"This order helps reduce plastic waste and supports sustainable products."}
+
+PROMPT: Bamboo Toothbrush Eco Friendly Toothbrush
+RESPONSE: {"primary_category":"Personal Care","sub_category":"Oral Care","seo_tags":["eco toothbrush","bamboo toothbrush","plastic free toothbrush"],"sustainability_filters":["plastic-free","biodegradable"]}
+
+PROMPT: impact calculation
+RESPONSE: {"plastic_saved":"1000 grams","carbon_avoided":"2.5 kg","impact_statement":"This order helps reduce plastic waste and supports sustainable products."}
+

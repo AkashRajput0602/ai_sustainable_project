@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Sustainable Commerce</title>
+</head>
+<body>
+
+<h2>Product Category Generator</h2>
+
+<input id="name" placeholder="Product name"><br><br>
+<textarea id="description" placeholder="Description"></textarea><br><br>
+<button onclick="generate()">Generate Category</button>
+
+<pre id="result"></pre>
+
+<h2>Impact Report Generator</h2>
+
+<input id="quantity" placeholder="Quantity"><br><br>
+<input id="plastic" placeholder="Plastic per product"><br><br>
+
+<button onclick="impact()">Generate Impact</button>
+
+<pre id="impactResult"></pre>
+
+<script>
+
+async function generate(){
+
+const name=document.getElementById("name").value;
+const description=document.getElementById("description").value;
+
+const res=await fetch("http://localhost:3000/generate-category",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({name,description})
+});
+
+const data=await res.json();
+
+document.getElementById("result").innerText=JSON.stringify(data,null,2);
+
+}
+
+
+async function impact(){
+
+const quantity=document.getElementById("quantity").value;
+const plastic=document.getElementById("plastic").value;
+
+const res=await fetch("http://localhost:3000/impact-report",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({
+quantity:quantity,
+plastic_per_product:plastic
+})
+});
+
+const data=await res.json();
+
+document.getElementById("impactResult").innerText=
+JSON.stringify(data,null,2);
+
+}
+
+</script>
+
+</body>
+</html>
